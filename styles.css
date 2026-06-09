@@ -1,0 +1,19 @@
+/* Activa View Transitions entre páginas */
+@view-transition {
+    navigation: auto;
+}
+
+/* Duración global */
+::view-transition-old(root),
+::view-transition-new(root) {
+    animation-duration: 1s;
+}
+
+/* 🔥 Elementos que quieres animar */
+.titulo {
+    view-transition-name: titulo;
+}
+
+.imagen {
+    view-transition-name: imagen;
+}
